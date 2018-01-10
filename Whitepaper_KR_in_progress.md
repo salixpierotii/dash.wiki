@@ -6,15 +6,17 @@ Daniel Diaz - daniel@dash.org
 
 한국어 번역: salixpierotii@gmail.com
 
-_**초록**. 사토시 나카모토의 작업인 비트코인을 기반으로 하는 암호 화폐로서 마스터노드 네트워크라고하는 2 단계 인센티브 네트워크와 같은 다양한 개선 사항이 있습니다. 대체 가능성을 높이기 위한 **프라이빗센드**, 중앙 권한없이 즉시 트랜잭션을 확인할 수 있는 **인스턴트센드**와 같은 다른 개선 사항이 포함됩니다._
+_**초록**. 사토시 나카모토의 작업인 비트코인을 기반으로 하는 암호 화폐로서 마스터노드 네트워크라고 하는 2 단계 인센티브 네트워크와 같은 다양한 개선 사항이 있습니다. 대체 가능성을 높이기 위한 **프라이빗센드**, 중앙 권한없이 즉시 트랜잭션을 확인할 수 있는 **인스턴트센드**와 같은 다른 개선 사항이 포함됩니다._
 
 
 
 
 
-### 1 Introduction
+### 1 소개
 
-Bitcoin [1] is a cryptocurrency that has emerged as a popular medium of exchange and is the first digital currency that has attracted a substantial number of users [2]. Since it’s inception in 2009, Bitcoin has been rapidly growing in mainstream adoption and merchant usage [3]. A main issue with the acceptance of Bitcoin in point-of-sale  (POS) situations is the time required to wait for the network to confirm the transaction made is valid, alternatively payment companies have created methods to allow vendors to take zero-confirmation transactions, but these solutions utilize a trusted counterparty to mediate the transaction outside of the protocol. 
+비트코인[1]은 대중적인 교환 매개로 떠오르며 현저히 많은 사용자를 끌어 들인 최초의 디지털 화폐입니다[2]. 2009년에 시작된 이래로 비트코인의 주류 채택과 상업적 이용이 급격히 증가하고 있습니다[3]. 매장에서 사용하는(POS, Point of Sale) 상황에서 비트코인을 받을 때 중요한 문제는 거래가 유효한지 확인하기 위해 네트워크를 기다리는데에 필요한 시간입니다. 그 대신 지불 회사는 판매자가 제로컨펌 트랜잭션을 수행하도록 하는 방안을 만들었습니다. 그러나 이런 해법은 신뢰할 만한 거래 상대방을 활용하여 프로토콜 외부의 트랜잭션을 중재합니다.
+
+
 
 Bitcoin provides pseudonymous transactions in a public ledger, with a one-to-one relationship between sender and receiver. This provides a permanent record of all transactions that have ever taken place on the network [5]. Bitcoin is widely known in academic circles to provide a low level of privacy, although with this limitation many people still entrust their financial history to it’s blockchain.  
 
