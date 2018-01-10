@@ -6,7 +6,7 @@ Daniel Diaz - daniel@dash.org
 
 한국어 번역: salixpierotii@gmail.com
 
-_**초록**. 사토시 나카모토의 작업인 비트코인을 기반으로 하는 암호 화폐로서 마스터노드 네트워크라고 하는 2 단계 인센티브 네트워크와 같은 다양한 개선 사항이 있습니다. 대체 가능성을 높이기 위한 **프라이빗센드**, 중앙 권한없이 즉시 트랜잭션을 확인할 수 있는 **인스턴트센드**와 같은 다른 개선 사항이 포함됩니다._
+_**초록**. 사토시 나카모토의 작업인 비트코인을 기반으로 하는 암호 화폐로서 마스터노드 네트워크라고 하는 보조 인센티브 네트워크와 같은 다양한 개선 사항이 있습니다. 대체 가능성을 높이기 위한 **프라이빗센드**, 중앙 권한없이 즉시 트랜잭션을 확인할 수 있는 **인스턴트센드**와 같은 다른 개선 사항이 포함됩니다._
 
 
 ### 1 소개
@@ -19,13 +19,13 @@ _**초록**. 사토시 나카모토의 작업인 비트코인을 기반으로 �
 
 ### 2 마스터노트 네트워크
 
-Full nodes are servers running on a P2P network, that allow peers to use them to receive updates about the events on the network. These nodes require significant amounts of traffic and other resources that carry substantial cost. As a result, on the Bitcoin network a steady decrease in the amount of these nodes has been observed for some time [7] and as a result block propagation have been upwards of 40 seconds[14]. Many solutions have been proposed such as a new reward scheme by Microsoft Research [4] and the Bitnodes incentive program [6]. 
+풀 노드는 P2P 네트워크에서 실행되는 서버로, 피어가 풀 노드를 통해 네트워크의 이벤트 업데이트를 수신하도록 합니다. 이 노드들은 막대한 트래픽과 상당한 비용을 동반한 다른 자원을 요구합니다. 결과적으로, 비트코인 네트워크에서 이런 노드의 수는 꾸준히 감소하고 [7], 결과적으로 블록 전파는 40초 이상으로 증가했습니다 [14]. 마이크로소프트 리서치 [4]와 비트노드 인센티브 프로그램 [6]은 새로운 보상 체계와 같은 다양한 솔루션을 제안했습니다.
 
 ![Figure 1: Bitcoin Full nodes in the spring of 2014](images/img00.png)
 
-_Figure 1: Bitcoin Full nodes in the spring of 2014_
+_Figure 1: 2014년 봄 비트코인 풀 노드_
 
-These nodes are very important to the health of the network. They provide clients with the ability to synchronize and quick propagation of messages throughout the network. We propose adding a secondary network, known as the Dash Masternode network. These nodes will have high availability and provide a required level of service to the network in order to take part in the Masternode Reward Program.
+이러한 노드는 네트워크 건전성에 매우 중요합니다. 이들은 클라이언트가 네트워크를 통해 메시지를 동기화하고 신속하게 전파하도록 기능을 제공합니다. 우리는 대시 마스터노드 네트워크라고 하는 보조 네트워크를 추가하는 방안을 제안합니다. 이 노드는 마스터노드 보상 프로그램에 참여하기 위해 가용성이 높고 네트워크에 필요한 수준의 서비스를 제공합니다.
 
 #### 2.1 Masternode Reward Program - Cost and Payments
 
