@@ -1,5 +1,5 @@
 Welcome to the dash wiki!
-## 대시: 개인 정보 중심의 암호화 통화
+## 대시: 개인 정보 중심의 암호 화폐
 
 Evan Duffield - evan@dash.org  
 Daniel Diaz - daniel@dash.org
@@ -9,16 +9,12 @@ Daniel Diaz - daniel@dash.org
 _**초록**. 사토시 나카모토의 작업인 비트코인을 기반으로 하는 암호 화폐로서 마스터노드 네트워크라고 하는 2 단계 인센티브 네트워크와 같은 다양한 개선 사항이 있습니다. 대체 가능성을 높이기 위한 **프라이빗센드**, 중앙 권한없이 즉시 트랜잭션을 확인할 수 있는 **인스턴트센드**와 같은 다른 개선 사항이 포함됩니다._
 
 
-
-
-
 ### 1 소개
 
 비트코인[1]은 대중적인 교환 매개로 떠오르며 현저히 많은 사용자를 끌어 들인 최초의 디지털 화폐입니다[2]. 2009년에 시작된 이래로 비트코인의 주류 채택과 상업적 이용이 급격히 증가하고 있습니다[3]. 매장에서 사용하는(POS, Point of Sale) 상황에서 비트코인을 받을 때 중요한 문제는 거래가 유효한지 확인하기 위해 네트워크를 기다리는데에 필요한 시간입니다. 그 대신 지불 회사는 판매자가 제로컨펌 트랜잭션을 수행하도록 하는 방안을 만들었습니다. 그러나 이런 해법은 신뢰할 만한 거래 상대방을 활용하여 프로토콜 외부의 트랜잭션을 중재합니다.
 
+비트코인은 보낸 사람과 받는 사람 사이의 일대일 관계로 공공 장부에 익명의 트랜잭션을 제공합니다. 이것은 네트워크 상에서 일어난 모든 트랜잭션을 영구적으로 기록합니다[5]. 비트코인은 개인 정보 수준이 낮다는 것이 학계에서 널리 알려져 있지만, 이런 한계에도 불구하고 많은 사람들이 여전히 재무 역사를 비트코인 블록 체인에 맡기고 있습니다.
 
-
-Bitcoin provides pseudonymous transactions in a public ledger, with a one-to-one relationship between sender and receiver. This provides a permanent record of all transactions that have ever taken place on the network [5]. Bitcoin is widely known in academic circles to provide a low level of privacy, although with this limitation many people still entrust their financial history to it’s blockchain.  
 
 Dash is the first privacy-centric cryptographic currency based on the work of Satoshi Nakamoto. In this paper we propose a series of improvements to Bitcoin resulting in a decentralized, strongly anonymous crypto-currency, with tamper-proof instant transactions and a secondary peer-to-peer (P2P) network incentivized to provide services to the Dash Network.
 
