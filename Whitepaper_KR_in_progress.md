@@ -17,7 +17,7 @@ _**초록**. 사토시 나카모토의 작업인 비트코인을 기반으로 �
 
 대시는 사토시 나카모토의 작업을 기반으로 한 최초의 개인 정보 중심 암호화폐입니다. 이 백서에서는 탈중앙화 및 강한 익명의 암호 화폐를 목표로 비트코인에 대한 인련의 개선 사항을 제안합니다. 변조 방지 된 즉석 트랜잭션과 2차 Peer-to-Peer(P2P) 네트워크를 통해 대시 네트워크에 서비스를 제공하기 위해 인센티브를 부여하는 방안입니다. 
 
-### 2 Masternode Network
+### 2 마스터노트 네트워크
 
 Full nodes are servers running on a P2P network, that allow peers to use them to receive updates about the events on the network. These nodes require significant amounts of traffic and other resources that carry substantial cost. As a result, on the Bitcoin network a steady decrease in the amount of these nodes has been observed for some time [7] and as a result block propagation have been upwards of 40 seconds[14]. Many solutions have been proposed such as a new reward scheme by Microsoft Research [4] and the Bitnodes incentive program [6]. 
 
