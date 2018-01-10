@@ -4,9 +4,13 @@ Welcome to the dash wiki!
 Evan Duffield - evan@dash.org  
 Daniel Diaz - daniel@dash.org
 
-번역: salixpierotii@gmail.com
+한국어 번역: salixpierotii@gmail.com
 
-_**Abstract**. A crypto-currency based on Bitcoin, the work of Satoshi Nakamoto, with various improvements such as a two-tier incentivized network, known as the Masternode network. Included are other improvements such as PrivateSend, for increasing fungibility and InstantSend which allows instant transaction confirmation without a centralized authority._
+_**초록**. 사토시 나카모토의 작업인 비트코인을 기반으로 하는 암호 화폐로서 마스터노드 네트워크라고하는 2 단계 인센티브 네트워크와 같은 다양한 개선 사항이 있습니다. 대체 가능성을 높이기 위한 **프라이빗센드**, 중앙 권한없이 즉시 트랜잭션을 확인할 수 있는 **인스턴트센드**와 같은 다른 개선 사항이 포함됩니다._
+
+
+
+
 
 ### 1 Introduction
 
