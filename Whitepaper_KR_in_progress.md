@@ -39,20 +39,21 @@ _Figure 1: 2014년 봄 비트코인 풀 노드_
 
 ![(n/t)* r*b*a](images/img01.png)
 
-Where:  
-_n_ is the number of Masternodes an operator controls  
-_t_ is the total number of Masternodes  
-_r_ is the current block reward (presently averaging about 5 DASH)  
-_b_ is blocks in an average day. For the Dash network this usually is 576.  
-_a_ is the average Masternode payment (45% of the average block amount)
+변수:
+_n_는 운영자가 제어하는 마스터노드 수입니다.
+_t_는 마스터노드 총 수입니다.
+_r_은 현재 블록 보상(현재 평균 약 5 대시)입니다.
+_b_은 평균 하루 동안의 블록입니다. 대시 네트워크의 경우 이것은 보통 576입니다.
+_a_는 평균 마스터노드 지불(평균 블록 양의 45 %)입니다.
 
-Return on investment for running a Masternode can be calculated as 
+마스터노드 실행 투자 수익은 다음과 같이 계산할 수 있습니다.
 
 ![((n/t)*r * b*a*365) / 1000](images/img02.png)
 
-Where variables are the same as above.
+변수는 위와 같습니다.
 
-The cost associated with running a Masternode creates a hard and soft limit of active nodes on the network. Currently with 5.3 million DASH in circulation, only 5,300 nodes could possibly be running on the network. The soft limit is imposed by the price it costs to acquire a node and the limited liquidity on exchanges due to usage of Dash as a currency and not merely an investment.
+마스터노드를 실행하는 데 드는 비용은 네트워크의 활성 노드에 하드/소프트 한계를 만듭니다. 현재 유통 중인 530만 대시로, 네트워크에 마스터노드를 5,300 개만 실행할 수 있습니다. 소프트 한계는 노드를 획득하는 데 드는 비용과 대시를 단순히 투자가 아닌 통화로 사용하기 때문에 거래소에서의 유동성 제한에 의해 부과됩니다.
+
 
 #### 2.2 Deterministic Ordering
 
