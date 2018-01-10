@@ -52,10 +52,10 @@ _a_는 평균 마스터노드 지불(평균 블록 양의 45 %)입니다.
 
 변수는 위와 같습니다.
 
-마스터노드를 실행하는 데 드는 비용은 네트워크의 활성 노드에 하드/소프트 한계를 만듭니다. 현재 유통 중인 530만 대시로, 네트워크에 마스터노드를 5,300 개만 실행할 수 있습니다. 소프트 한계는 노드를 획득하는 데 드는 비용과 대시를 단순히 투자가 아닌 통화로 사용하기 때문에 거래소에서의 유동성 제한에 의해 부과됩니다.
+마스터노드를 실행하는 데 드는 비용은 네트워크의 활성 노드에 하드/소프트 한계를 만듭니다. 현재 유통 중인 530만 대시로, 네트워크에 마스터노드를 5,300 개만 실행할 수 있습니다. 소프트 한계는 노드를 획득하는 데 드는 비용과 대시를 단순히 투자가 아닌 통화로 사용하기 때문에 생기는 거래소에서의 유동성 제한에 의해 생겨납니다.
 
 
-#### 2.2 Deterministic Ordering
+#### 2.2 결정론적 순서
 
 A special deterministic algorithm is used to create a pseudo-random ordering of the Masternodes. By using the hash from the proof-of-work for each block, security of this functionality will be provided by the mining network.
 
