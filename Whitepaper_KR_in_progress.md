@@ -25,17 +25,17 @@ _**초록**. 사토시 나카모토의 작업인 비트코인을 기반으로 �
 
 _Figure 1: 2014년 봄 비트코인 풀 노드_
 
-이러한 노드는 네트워크 건전성에 매우 중요합니다. 이들은 클라이언트가 네트워크를 통해 메시지를 동기화하고 신속하게 전파하도록 기능을 제공합니다. 우리는 대시 마스터노드 네트워크라고 하는 보조 네트워크를 추가하는 방안을 제안합니다. 이 노드는 마스터노드 보상 프로그램에 참여하기 위해 가용성이 높고 네트워크에 필요한 수준의 서비스를 제공합니다.
+이러한 노드는 네트워크 건전성에 매우 중요합니다. 이들은 클라이언트가 네트워크를 통해 메시지를 동기화하고 신속하게 전파하도록 기능을 제공합니다. 우리는 대시 마스터노드 네트워크라고 하는 보조 네트워크를 추가하는 방안을 제안합니다. 이 노드는 가용성이 높고 네트워크에 필요한 수준의 서비스를 제공하여 마스터노드 보상 프로그램에 참여합니다.
 
-#### 2.1 Masternode Reward Program - Cost and Payments
+#### 2.1 마스터노드 보상 프로그램 - 비용 및 지불
 
-Much of the reason for the decrease of full nodes on the Bitcoin network, is the lack of incentive to run one. Over time the cost of running a full node increases as the network gets used more, creating more bandwidth and costing the operator more money. As the cost rises, operators consolidate their services to be cheaper to run or run a light client, which does not help the network at all. 
+비트코인 네트워크에서 풀 노드가 줄어든 큰 이유는 이를 실행할 만한 인센티브가 없는 것입니다. 네트워크 사용량이 많아지고 더 많은 대역폭을 만들고 운영자는 돈이 많이 필요하므로 시간이 지나면서 풀 노드 실행 비용은 증가합니다. 비용이 올라감에 따라 운영자는 실행하기 저렴한 쪽으로 서비스를 통합하거나 가벼운 클라이언트를 실행하게 되고, 이는 네트워크에 전혀 도움이 되지 않습니다.
 
-Masternodes are full nodes, just like in the Bitcoin network, except they must provide a level of service to the network and have a bond of collateral to participate. Collateral is never forfeit and is safe while the Masternode is operating. This allows investors to provide a service to the network, earn interest on their investment and reduce the volatility of the currency. 
+마스터노드는 비트코인 네트워크와 마찬가지로 풀 노드입니다. 단, 네트워크에 서비스 수준을 제공하고 담보를 보증해야 합니다. 담보는 절대로 몰수되지 않으며 마스터노드가 운영되는 동안은 안전합니다. 이를 통해 투자자는 네트워크에 서비스를 제공하고, 투자에 대한 이익을 얻으며 통화의 변동성을 줄일 수 있습니다. 
 
-To run a Masternode, the node must store 1,000DASH. When active, nodes provide services to clients on the network and in return are paid in the form of a dividend. This allows the users to pay for the services and earn a return on investment. Masternodes are all paid from the same pool of money, approximately 45% [footnote] of the total block reward is dedicated to this program. 
+마스터노드를 실행하기 위해, 노드는 1,000대시를 비축해야 합니다. 활성 상태일 때, 노드는 네트워크의 클라이언트에게 서비스를 제공하고 그 대가를 배당금 형태로 받습니다. 이를 통해 사용자는 서비스 비용을 지불하고 투자 수익을 얻을 수 있습니다. 마스터노드는 모두 동일한 자금 풀에서 지급 받으며, 총 블록 보상의 약 45% [각주]가 이 프로그램 전용입니다. 
 
-Due to the fact that the Masternode rewards program is a fixed percentage and the Masternode network nodes are fluctuating, expected Masternode rewards will vary according to the current total count of active Masternodes. Payments for a standard day for running a Masternode can be calculated by using the following formula:
+마스터노드 보상 프로그램이 고정 비율이고 마스터노드 네트워크 노드의 수가 유동적이라는 사실 때문에, 기대 마스터노드 보상은 현재 활성화된 마스터노드의 총 수에 따라 달라집니다. 마스터노드를 실행하는 표준 일 수에 따라 지불은 다음 공식을 사용하여 계산할 수 있습니다.
 
 ![(n/t)* r*b*a](images/img01.png)
 
